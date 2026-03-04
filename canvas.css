@@ -1,5 +1,5 @@
 body{
-background-color: rgb(255, 0, 234);
+background-color: black;
 display: flex
 justify-content center;
 align-items: center;
@@ -9,7 +9,7 @@ margin 0;
 
 #juego{
 
-border: 3px solid rgb(209, 0, 111);
+border: 3px solid white;
 
 }
 
